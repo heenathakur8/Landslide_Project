@@ -1,0 +1,25 @@
+{
+  "study_area": "Shimla, Himachal Pradesh, India",
+  "model": "Random Forest (300 trees)",
+  "risk_distribution": {
+    "low_risk_pct": 6.7,
+    "medium_risk_pct": 45.97,
+    "high_risk_pct": 47.34
+  },
+  "feature_count": 7,
+  "features_used": [
+    "elevation",
+    "slope",
+    "aspect",
+    "curvature",
+    "twi",
+    "tpi",
+    "rainfall"
+  ],
+  "pixel_resolution_m": 30,
+  "risk_classes": {
+    "0": "Low",
+    "1": "Medium",
+    "2": "High"
+  }
+}
